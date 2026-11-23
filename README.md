@@ -51,8 +51,9 @@ $\color{#6D2B2A}{\text{𝘀𝗲𝗯𝗮𝘀𝘁𝗶𝗮𝗻 𝘀𝘁𝗮𝗻 ent
 <summary>$\color{#6D2B2A}{\text{hey.. open this}}$</summary>
 
 $\color{#7E4E4B}{\text{if you're looking at my profile.. you might aswell sign my ata and check my socials right?? ahaha... no? ok.}}$ 
+ 
+$\color{#7E4E4B}{\text{oc repository if you're interested ok...}}$ https://github.com/melootonin/caleb-oliver
 
-$\color{#7E4E4B}{\text{my oc repository if you wanna check it out.. >> https://github.com/melootonin/caleb-oliver }}$
 </details>
 
 
