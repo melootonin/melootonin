@@ -54,7 +54,7 @@ $\color{#7E4E4B}{\text{if you're looking at my profile.. you might aswell sign m
  
 $\color{#7E4E4B}{\text{oc repository if you're interested ok...}}$ https://github.com/melootonin/caleb-oliver
 
-$\color{#7E4E4B}{\text{im mostly a mcu watcher... so please educate me and recommend me comics when u can!!!!}}$ 
+$\color{#7E4E4B}{\text{im mostly a mcu watcher... so please educate me and recommend me comics!!}}$ 
 
 
 </details>
