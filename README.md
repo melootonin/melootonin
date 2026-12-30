@@ -17,11 +17,13 @@
 <img width="839" height="1040" alt="image" src="https://github.com/user-attachments/assets/7a0da6dd-f40b-4011-9286-8116da71aca0" />
 
 
-
 <td width="52%" align="center">
 
+<img width="800" height="100" alt="145b810d-5c6a-463a-86be-ff25386bdeff" src="https://github.com/user-attachments/assets/6966d63f-26dc-400f-af28-bb3bdd9778ad" />
+
+
   <h2>
-    $\color{#6D2B2A}{\text{᧗ᥱ𝓁'𝓈 ꬶιthυɓ}}$
+    $\color{#74000D}{\text{᧗ᥱ𝓁'𝓈 ꬶιthυɓ}}$
   </h2>
 
   <p>
@@ -40,6 +42,8 @@
     <a href="YOUR_LINK">$\color{#6D2B2A}{\text{byi & dni}}$</a><br>
     <a href="YOUR_LINK">$\color{#6D2B2A}{\text{guestbook}}$</a>
   </p>
+
+  
 
 </td>
 </tr>
