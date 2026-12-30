@@ -96,6 +96,9 @@ $\color{#484848}{\text{im mostly a mcu watcher... so please educate me and recom
 <tr>
 <td width="48%">
 
+  <img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/38820c6b-406a-4511-bec6-9e2762f0990c" />
+
+
   <h3>$\color{#000000}{\text{BYI}}$</h3>
 
   <p>
