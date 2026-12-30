@@ -161,9 +161,30 @@ $\color{#484848}{\text{art by hiro @shrimpfriedhiro on X}}$<br>
 
 $\color{#484848}{\text{best viewed on pc}}$<br>
 
-<img width="335" height="76" alt="image" src="https://github.com/user-attachments/assets/c44a9ffe-4df2-4a83-9951-67ee958c0171" />
 
 <!-- git by @melootoninn -->
+
+   <details>
+<summary>hi random stuff ok</summary>
+
+<img width="335" height="76" alt="image" src="https://github.com/user-attachments/assets/c44a9ffe-4df2-4a83-9951-67ee958c0171" />
+
+  <p>
+
+<img width="336" height="336" alt="image" src="https://github.com/user-attachments/assets/c8b239bb-2310-4a20-9a6e-c1112cd1ca13" />
+
+ <p>
+
+<img width="336" height="589" alt="image" src="https://github.com/user-attachments/assets/040a7bae-bd1d-439a-b5e6-30259e14b5c4" />
+
+
+  <p>
+
+
+<img width="489" height="519" alt="image" src="https://github.com/user-attachments/assets/38300322-dbef-477e-8198-ac89dc1ad53d" />
+
+</details>
+
 
 
 
