@@ -95,6 +95,15 @@ $\color{#484848}{\text{im mostly a mcu watcher... so please educate me and recom
 </tr>
 <tr>
 <td width="48%">
+
+  <h3>$\color{#000000}{\text{BYI}}$</h3>
+
+  <p>
+$\color{#484848}{\text{supernatural}}$<br>
+  $\color{#6D6D6D}{\text{marvel cinematic universe}}$<br>
+    $\color{#9B9B9B}{\text{the boys}}$<br>
+
+  
   <h3>$\color{#000000}{\text{IᑎTᗴᖇᗴՏTՏ}}$</h3>
 
   <p>
@@ -109,6 +118,7 @@ $\color{#484848}{\text{supernatural}}$<br>
 
 <img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/edccdce4-024d-4eb9-8fb0-f11d1c1cca71" />
 
+$\color{#484848}{\text{art by hiro @shrimpfriedhiro on X}}$<br>
 
 
 </td>
