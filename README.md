@@ -131,6 +131,10 @@ $\color{#6D6D6D}{\text{sometimes i dont entirely understand the tone of a messag
 
 $\color{#6D6D6D}{\text{ so tone tags when you think are needed are appreciated!!}}$
 
+$\color{#9B9B9B}{\text{i am very horrible at interacting with people first}}$ 
+
+$\color{#9B9B9B}{\text{but i LOVE talking!!!! so please int if u wanna!}}$
+
   <p>
 
 
