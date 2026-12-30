@@ -45,7 +45,7 @@ $\color{#000000}{\text{᧗ᥱ𝓁'𝓈}}\color{#9B9B9B}{\text{ ꬶι}}\color{#6D
 
 
   <p>
-  $\color{#353535}{\text{𝐬𝐩𝐧 fan}}$ $\color{#484848}{\text{· 𝐦𝐜𝐮 fan}}$ $\color{#353535}{\text{· 𝐭𝐡𝐞 𝐛𝐨𝐲𝐬 fan}}$ 
+  $\color{#9B9B9B}{\text{𝐬𝐩𝐧 fan}}$ $\color{#6D6D6D}{\text{· 𝐦𝐜𝐮 fan}}$ $\color{#9B9B9B}{\text{· 𝐭𝐡𝐞 𝐛𝐨𝐲𝐬 fan}}$ 
   </p>
 
 <img width="768" height="26" alt="image" src="https://github.com/user-attachments/assets/7054e847-a295-4edc-b958-ce48b5110fee" />
