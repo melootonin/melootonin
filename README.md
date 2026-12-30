@@ -18,6 +18,8 @@
 <td width="48%">
 <img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/009034b8-f22d-4621-9197-33f9a3a68cff" />
 
+<div align="center">
+
 $\color{#484848}{\text{art by ??? dm if found source}}$<br>
 
 
