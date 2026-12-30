@@ -98,23 +98,28 @@ $\color{#484848}{\text{im mostly a mcu watcher... so please educate me and recom
 
   <img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/38820c6b-406a-4511-bec6-9e2762f0990c" />
 
+<div align="center">
 
-  <h3>$\color{#000000}{\text{BYI}}$</h3>
+
+   <details>
+<summary>$\color{#9B9B9B}{\text{☆}}$</summary>
+
+$\color{#9B9B9B}{\text{please iwc if you're 16+}}$ 
+ 
+$\color{#6D6D6D}{\text{i am a minor!! 13-15 int}}$ 
+
+$\color{#484848}{\text{do note i make brainrot jokes from time to time and i use caps}}$ 
+
+$\color{#6D6D6D}{\text{sometimes i dont entirely understand the tone of a message, }}$
+
+$\color{#6D6D6D}{\text{ so tone tags when you think are needed are appreciated!!}}$
 
   <p>
-$\color{#484848}{\text{supernatural}}$<br>
-  $\color{#6D6D6D}{\text{marvel cinematic universe}}$<br>
-    $\color{#9B9B9B}{\text{the boys}}$<br>
 
-  
-  <h3>$\color{#000000}{\text{IᑎTᗴᖇᗴՏTՏ}}$</h3>
 
-  <p>
-$\color{#484848}{\text{supernatural}}$<br>
-  $\color{#6D6D6D}{\text{marvel cinematic universe}}$<br>
-    $\color{#9B9B9B}{\text{the boys}}$<br>
+<div align="center">
 
-  </p>
+
 </td>
 <td width="52%" align="center">
 
