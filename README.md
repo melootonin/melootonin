@@ -53,13 +53,13 @@
 
 
    <details>
-<summary>$\color{#6D2B2A}{\text{hey.. open this}}$</summary>
+<summary>$\color{#000000}{\text{hey.. open this}}$</summary>
 
-$\color{#7E4E4B}{\text{if you're looking at my profile.. you might aswell sign my ata and check my socials right?? ahaha... no? ok.}}$ 
+$\color{#9B9B9B}{\text{if you're looking at my profile.. you might aswell sign my ata and check my socials right?? ahaha... no? ok.}}$ 
  
-$\color{#7E4E4B}{\text{oc repository if you're interested ok...}}$ https://github.com/melootonin/caleb-oliver
+$\color{#6D6D6D}{\text{oc repository if you're interested ok...}}$ https://github.com/melootonin/caleb-oliver
 
-$\color{#7E4E4B}{\text{im mostly a mcu watcher... so please educate me and recommend me comics!!}}$ 
+$\color{#484848}{\text{im mostly a mcu watcher... so please educate me and recommend me comics!!}}$ 
 
 
 </details>
@@ -95,12 +95,12 @@ $\color{#7E4E4B}{\text{im mostly a mcu watcher... so please educate me and recom
 </tr>
 <tr>
 <td width="48%">
-  <h3>$\color{#6D2B2A}{\text{interests}}$</h3>
+  <h3>$\color{#000000}{\text{IᑎTᗴᖇᗴՏTՏ}}$</h3>
 
   <p>
-$\color{#7E4E4B}{\text{supernatural}}$<br>
-  $\color{#7E4E4B}{\text{marvel cinematic universe}}$<br>
-    $\color{#7E4E4B}{\text{the boys}}$<br>
+$\color{#484848}{\text{supernatural}}$<br>
+  $\color{#6D6D6D}{\text{marvel cinematic universe}}$<br>
+    $\color{#9B9B9B}{\text{the boys}}$<br>
 
   </p>
 </td>
