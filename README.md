@@ -1,93 +1,89 @@
-<div align="center">
 
-<!-- top decp -->
+<div align="center">
+<!-- Ttop deco -->
 <p align="center">
-  <img src="insert" width="100%">
+  <img src="YOUR_TOP_LACE" width="100%">
 </p>
 
-<!-- introoo -->
+<!-- introwoo -->
 <table width="100%">
 <tr>
 <td colspan="2" align="center">
-  <img src="insert" width="100%">
+  <img src="YOUR_WIDE_HEADER_IMAGE" width="100%">
 </td>
 </tr>
 <tr>
 <td width="48%">
-  <img src="insert" width="100%">
+  <img src="YOUR_PORTRAIT_IMAGE" width="100%">
 </td>
 <td width="52%" align="center">
 
   <h2>
-    <font color="#7E3333">mel's github</font>
+    $\color{#6D2B2A}{\text{𝐦𝐞𝐥'𝐬 𝐜𝐨𝐫𝐧𝐞𝐫}}$
   </h2>
 
   <p>
-    <font color="#A66B6B">
-      etcetcetctcetctetcetce.
-    </font>
+    $\color{#7E4E4B}{\text{a little introduction goes here.}}$
   </p>
 
   <p>
-    <font color="#7E3333">
-      spn fan · mcu fan<br>
-      the boys fan · minor
-    </font>
+    $\color{#7E4E4B}{\text{𝐬𝐩𝐧 fan}}$ $\color{#7E4E4B}{\text{· 𝐦𝐜𝐮 fan}}$<br>
+    $\color{#7E4E4B}{\text{· 𝐭𝐡𝐞 𝐛𝐨𝐲𝐬 fan}}$ $\color{#7E4E4B}{\text{· 𝐛𝐟6 fan}}$
   </p>
 
   <p>
-    <a href="link"><font color="#7E3333">ata.book</font></a><br>
-    <a href="link"><font color="#7E3333">carrd</font></a><br>
-    <a href="link"><font color="#7E3333">spotify</font></a>
+    <a href="YOUR_LINK">$\color{#6D2B2A}{\text{straw.page}}$</a><br>
+    <a href="YOUR_LINK">$\color{#6D2B2A}{\text{byi & dni}}$</a><br>
+    <a href="YOUR_LINK">$\color{#6D2B2A}{\text{guestbook}}$</a>
   </p>
 
 </td>
 </tr>
 </table>
 
-<!-- collage of images -->
+<!-- image collageuhhhhhh -->
 <p align="center">
-  <img src="insert" width="32%">
-  <img src="insert" width="32%">
-  <img src="insert" width="32%">
+  <img src="YOUR_IMAGE_1" width="32%">
+  <img src="YOUR_IMAGE_2" width="32%">
+  <img src="YOUR_IMAGE_3" width="32%">
 </p>
 
-<!-- mi interesting orsomething -->
+<!-- intervesitsthiwt -->
 <table width="100%">
 <tr>
 <td width="50%" align="center">
 
-  <h3><font color="#7E3333">𓂃 interests</font></h3>
+  <h3>$\color{#6D2B2A}{\text{𓂃 interests}}$</h3>
 
   <p>
-    <font color="#A66B6B">
-      supernatural<br>
-      marvel cinematic universe<br>
-      the boys<br>
-      favourite characters<br>
-      current obsessions
-    </font>
+    $\color{#7E4E4B}{\text{supernatural}}$<br>
+    $\color{#7E4E4B}{\text{marvel cinematic universe}}$<br>
+    $\color{#7E4E4B}{\text{the boys}}$<br>
+    $\color{#7E4E4B}{\text{favourite characters}}$<br>
+    $\color{#7E4E4B}{\text{current obsessions}}$
   </p>
 
 </td>
 <td width="50%">
-  <img src="insert" width="100%">
+  <img src="YOUR_IMAGE_4" width="100%">
 </td>
 </tr>
 </table>
 
 <!-- artwork -->
 <p align="center">
-  <img src="insert" width="100%">
+  <img src="YOUR_TALL_ARTWORK" width="100%">
 </p>
 
-<!-- final image thingy -->
+
+
+<!-- last images -->
 <p align="center">
   <img src="YOUR_IMAGE_5" width="49%">
   <img src="YOUR_IMAGE_6" width="49%">
 </p>
 
-<!-- bottom deco below -->
+<!-- BOTTOM deco -->
 <p align="center">
   <img src="YOUR_BOTTOM_LACE" width="100%">
 </p>
