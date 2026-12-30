@@ -26,7 +26,7 @@
 
 
   <h2>
-   $\color{#000000}{\text{᧗ᥱ𝓁'𝓈}}\color{#9B9B9B}{\text{ ꬶι}}\color{#6D6D6D}{\text{th}}\color{#484848}{\text{υ}}\color{#353535}{\text{ɓ}}$  
+$\color{#000000}{\text{᧗ᥱ𝓁'𝓈}}\color{#9B9B9B}{\text{ ꬶι}}\color{#6D6D6D}{\text{th}}\color{#484848}{\text{υ}}\color{#353535}{\text{ɓ}}$  
 
     
     
