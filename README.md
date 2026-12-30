@@ -16,7 +16,8 @@
 </tr>
 <tr>
 <td width="48%">
-<img width="839" height="1040" alt="image" src="https://github.com/user-attachments/assets/5addb731-2c73-4dd4-89b5-569e0179f71d" />
+<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/009034b8-f22d-4621-9197-33f9a3a68cff" />
+
 
 
 
