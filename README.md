@@ -2,7 +2,7 @@
 <div align="center">
 
 <p align="center">
-<img width="2048" height="320" alt="image" src="https://github.com/user-attachments/assets/a847561a-aec5-4332-beda-e489fa57e5bd" />
+<img width="1557" height="429" alt="image" src="https://github.com/user-attachments/assets/4c87ef54-490f-485d-b12c-d975182336b1" />
 </p>
 
 
