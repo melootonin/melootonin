@@ -18,6 +18,7 @@
 <td width="48%">
 <img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/009034b8-f22d-4621-9197-33f9a3a68cff" />
 
+$\color{#484848}{\text{art by ??? dm if found source}}$<br>
 
 
 
@@ -29,7 +30,7 @@
 
 
   <h2>
-$\color{#000000}{\text{᧗ᥱ𝓁'𝓈}}\color{#9B9B9B}{\text{ ꬶι}}\color{#6D6D6D}{\text{th}}\color{#484848}{\text{υ}}\color{#353535}{\text{ɓ}}$  
+$\color{#484848}{\text{᧗ᥱ𝓁'𝓈}}\color{#9B9B9B}{\text{ ꬶι}}\color{#6D6D6D}{\text{th}}\color{#484848}{\text{υ}}\color{#353535}{\text{ɓ}}$  
 
     
     
@@ -40,6 +41,8 @@ $\color{#000000}{\text{᧗ᥱ𝓁'𝓈}}\color{#9B9B9B}{\text{ ꬶι}}\color{#6D
 
   <p>
 <img width="768" height="26" alt="image" src="https://github.com/user-attachments/assets/29b82fd3-4fa7-4dfb-86bd-5756817b1ce0" /> 
+
+    
 
     
   [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Ephesis&size=185&duration=5000&pause=2500&color=484848&center=true&vCenter=true&width=2000&height=260&lines=Human+beings+in+a+mob.;What's+a+mob+to+a+king%3F;What's+a+king+to+a+god%3F;What's+a+god+to+a+non-believer%3F;Who+don't+believe+in+anything%3F)](https://git.io/typing-svg)
