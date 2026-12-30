@@ -5,6 +5,8 @@
 <img width="1557" height="429" alt="image" src="https://github.com/user-attachments/assets/4c87ef54-490f-485d-b12c-d975182336b1" />
 </p>
 
+<!-- git by @melootoninn -->
+
 
 <table width="100%">
 <tr>
@@ -95,7 +97,7 @@ $\color{#484848}{\text{comics!}}$
 </p>
 
 
-
+ >
 <table width="100%">
 <tr>
 <td colspan="2" align="center">
@@ -108,7 +110,7 @@ $\color{#484848}{\text{comics!}}$
   <img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/38820c6b-406a-4511-bec6-9e2762f0990c" />
 
 <div align="center">
-
+<!-- git by @melootoninn -->
 
    <details>
 <summary>$\color{#9B9B9B}{\text{☆}}$</summary>
@@ -152,3 +154,5 @@ $\color{#484848}{\text{art by hiro @shrimpfriedhiro on X}}$<br>
   <img width="1557" height="429" alt="image" src="https://github.com/user-attachments/assets/3e59279e-a049-4a78-af16-85a59c852a82" />
 
 $\color{#484848}{\text{best viewed on pc}}$<br>
+<!-- git by @melootoninn -->
+
