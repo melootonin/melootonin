@@ -2,7 +2,7 @@
 <div align="center">
 <!-- Ttop deco -->
 <p align="center">
-  <img src="YOUR_TOP_LACE" width="100%">
+<img width="1280" height="426" alt="image" src="https://github.com/user-attachments/assets/8b22348c-6cf5-4c49-a661-d848c6b5220a" />
 </p>
 
 <!-- introwoo -->
@@ -14,8 +14,7 @@
 </tr>
 <tr>
 <td width="48%">
-  <img src="YOUR_PORTRAIT_IMAGE" width="100%">
-</td>
+asdsadsdf dfgsdfg</td>
 <td width="52%" align="center">
 
   <h2>
@@ -51,11 +50,18 @@
 </p>
 
 <!-- intervesitsthiwt -->
+
+
+<!-- extra -->
 <table width="100%">
 <tr>
-<td width="50%" align="center">
-
-  <h3>$\color{#6D2B2A}{\text{𓂃 interests}}$</h3>
+<td colspan="2" align="center">
+  <img src="YOUR_WIDE_HEADER_IMAGE" width="100%">
+</td>
+</tr>
+<tr>
+<td width="48%">
+  <h3>$\color{#6D2B2A}{\text{interests}}$</h3>
 
   <p>
 $\color{#7E4E4B}{\text{supernatural}}$<br>
@@ -63,13 +69,18 @@ $\color{#7E4E4B}{\text{supernatural}}$<br>
     $\color{#7E4E4B}{\text{the boys}}$<br>
 
   </p>
-
 </td>
-<td width="50%">
-  <img src="YOUR_IMAGE_4" width="100%">
+<td width="52%" align="center">
+
+
+<img src="YOUR_IMAGE_2" width="32%">
+
+
 </td>
 </tr>
 </table>
+
+
 
 <!-- artwork -->
 <p align="center">
@@ -84,7 +95,4 @@ $\color{#7E4E4B}{\text{supernatural}}$<br>
   <img src="YOUR_IMAGE_6" width="49%">
 </p>
 
-<!-- BOTTOM deco -->
-<p align="center">
-  <img src="YOUR_BOTTOM_LACE" width="100%">
-</p>
+<img width="1280" height="426" alt="image" src="https://github.com/user-attachments/assets/fdf49b74-2cef-4069-be67-b412af26f1b0" />
