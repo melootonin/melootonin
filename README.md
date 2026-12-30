@@ -89,12 +89,7 @@ $\color{#484848}{\text{comics!}}$
 
 
 <p align="center">
-<img width="245" height="90" alt="image" src="https://github.com/user-attachments/assets/ca5f7c63-a665-402f-8113-017097d522d3" />
-
-<img width="245" height="90" alt="image" src="https://github.com/user-attachments/assets/6a457414-e403-4b46-8774-ffdf33800972" />
-<img width="245" height="90" alt="image" src="https://github.com/user-attachments/assets/08495b29-d510-460f-8dd3-8fd5506bf290" />
-
-<img width="245" height="90" alt="image" src="https://github.com/user-attachments/assets/506b0896-342d-45a0-b831-5422db6ef6fc" />
+<img width="225" height="90" alt="image" src="https://github.com/user-attachments/assets/ca5f7c63-a665-402f-8113-017097d522d3" /> <img width="225" height="90" alt="image" src="https://github.com/user-attachments/assets/6a457414-e403-4b46-8774-ffdf33800972" /> <img width="225" height="90" alt="image" src="https://github.com/user-attachments/assets/08495b29-d510-460f-8dd3-8fd5506bf290" /> <img width="225" height="90" alt="image" src="https://github.com/user-attachments/assets/506b0896-342d-45a0-b831-5422db6ef6fc" />
 
 
 </p>
@@ -152,11 +147,6 @@ $\color{#484848}{\text{art by hiro @shrimpfriedhiro on X}}$<br>
 
 
 <p align="center">
-<img width="245" height="90" alt="image" src="https://github.com/user-attachments/assets/7e71414a-7b0e-4e8b-b92b-c2053c3f2d65" />
-
-<img width="245" height="90" alt="image" src="https://github.com/user-attachments/assets/1873595c-4692-4561-8725-f70ef0769419" />
-<img width="245" height="90" alt="image" src="https://github.com/user-attachments/assets/d6e614ef-1d45-4307-8651-7fde61f0fa7f" />
-
-<img width="245" height="90" alt="image" src="https://github.com/user-attachments/assets/d653e242-1bbb-4da2-a7a3-75ccd509cdce" />
-
-<img width="1557" height="429" alt="image" src="https://github.com/user-attachments/assets/3e59279e-a049-4a78-af16-85a59c852a82" />
+<img width="225" height="90" alt="image" src="https://github.com/user-attachments/assets/7e71414a-7b0e-4e8b-b92b-c2053c3f2d65" /> <img width="225" height="90" alt="image" src="https://github.com/user-attachments/assets/1873595c-4692-4561-8725-f70ef0769419" /> <img width="225" height="90" alt="image" src="https://github.com/user-attachments/assets/d6e614ef-1d45-4307-8651-7fde61f0fa7f" /> <img width="225" height="90" alt="image" src="https://github.com/user-attachments/assets/d653e242-1bbb-4da2-a7a3-75ccd509cdce" /> 
+  
+  <img width="1557" height="429" alt="image" src="https://github.com/user-attachments/assets/3e59279e-a049-4a78-af16-85a59c852a82" />
