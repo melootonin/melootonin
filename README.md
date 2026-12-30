@@ -19,16 +19,18 @@
 <td width="52%" align="center">
 
   <h2>
-    $\color{#6D2B2A}{\text{𝐦𝐞𝐥'𝐬 𝐜𝐨𝐫𝐧𝐞𝐫}}$
+    $\color{#6D2B2A}{\text{᧗ᥱ𝓁'𝓈 ꬶιthυɓ}}$
   </h2>
 
   <p>
-    $\color{#7E4E4B}{\text{a little introduction goes here.}}$
+    
+  [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Ephesis&size=150&duration=5000&pause=2500&color=4D2A28&center=true&vCenter=true&width=2000&height=260&lines=Human+beings+in+a+mob.;What's+a+mob+to+a+king%3F;What's+a+king+to+a+god%3F;What's+a+god+to+a+non-believer%3F;Who+don't+believe+in+anything%3F)](https://git.io/typing-svg)
+    
+
   </p>
 
   <p>
-    $\color{#7E4E4B}{\text{𝐬𝐩𝐧 fan}}$ $\color{#7E4E4B}{\text{· 𝐦𝐜𝐮 fan}}$<br>
-    $\color{#7E4E4B}{\text{· 𝐭𝐡𝐞 𝐛𝐨𝐲𝐬 fan}}$ $\color{#7E4E4B}{\text{· 𝐛𝐟6 fan}}$
+    $\color{#7E4E4B}{\text{𝐬𝐩𝐧 fan}}$ $\color{#7E4E4B}{\text{· 𝐦𝐜𝐮 fan}}$ $\color{#7E4E4B}{\text{· 𝐭𝐡𝐞 𝐛𝐨𝐲𝐬 fan}}$ $\color{#7E4E4B}{\text{· 𝐛𝐟6 fan}}$
   </p>
 
   <p>
@@ -56,11 +58,10 @@
   <h3>$\color{#6D2B2A}{\text{𓂃 interests}}$</h3>
 
   <p>
-    $\color{#7E4E4B}{\text{supernatural}}$<br>
-    $\color{#7E4E4B}{\text{marvel cinematic universe}}$<br>
+$\color{#7E4E4B}{\text{supernatural}}$<br>
+  $\color{#7E4E4B}{\text{marvel cinematic universe}}$<br>
     $\color{#7E4E4B}{\text{the boys}}$<br>
-    $\color{#7E4E4B}{\text{favourite characters}}$<br>
-    $\color{#7E4E4B}{\text{current obsessions}}$
+
   </p>
 
 </td>
