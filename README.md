@@ -1,11 +1,11 @@
 
 <div align="center">
-<!-- Ttop deco -->
+
 <p align="center">
 <img width="2048" height="320" alt="image" src="https://github.com/user-attachments/assets/a847561a-aec5-4332-beda-e489fa57e5bd" />
 </p>
 
-<!-- introwoo -->
+
 <table width="100%">
 <tr>
 <td colspan="2" align="center">
@@ -22,11 +22,13 @@
 
 <td width="52%" align="center">
 
-<img width="400" height="73" alt="image" src="https://github.com/user-attachments/assets/69ec0ebf-16e4-45f2-9c4b-eb5898fc3e04" />
+<img width="400" height="73" alt="image" src="https://github.com/user-attachments/assets/69ec0ebf-16e4-45f2-9c4b-eb5898fc3e04" /> 
 
 
   <h2>
-   $\color{#000000}{\text{᧗ᥱ𝓁'𝓈}}\color{#9B9B9B}{\text{ ꬶι}}\color{#6D6D6D}{\text{th}}\color{#484848}{\text{υ}}\color{#353535}{\text{ɓ}}$    
+   $\color{#000000}{\text{᧗ᥱ𝓁'𝓈}}\color{#9B9B9B}{\text{ ꬶι}}\color{#6D6D6D}{\text{th}}\color{#484848}{\text{υ}}\color{#353535}{\text{ɓ}}$  
+
+    
     
     
   </h2>
@@ -34,10 +36,10 @@
   
 
   <p>
-<img width="768" height="26" alt="image" src="https://github.com/user-attachments/assets/29b82fd3-4fa7-4dfb-86bd-5756817b1ce0" />
+<img width="768" height="26" alt="image" src="https://github.com/user-attachments/assets/29b82fd3-4fa7-4dfb-86bd-5756817b1ce0" /> 
 
     
-  [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Ephesis&size=185&duration=5000&pause=2500&color=000000&center=true&vCenter=true&width=2000&height=260&lines=Human+beings+in+a+mob.;What's+a+mob+to+a+king%3F;What's+a+king+to+a+god%3F;What's+a+god+to+a+non-believer%3F;Who+don't+believe+in+anything%3F)](https://git.io/typing-svg)
+  [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Ephesis&size=185&duration=5000&pause=2500&color=484848&center=true&vCenter=true&width=2000&height=260&lines=Human+beings+in+a+mob.;What's+a+mob+to+a+king%3F;What's+a+king+to+a+god%3F;What's+a+god+to+a+non-believer%3F;Who+don't+believe+in+anything%3F)](https://git.io/typing-svg)
 
 
   <p>
@@ -51,15 +53,24 @@
 
   <p>
 
+<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/64b75f71-c76d-4b5a-8c37-ce93277b890b" /> <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/a92989da-53c8-45f8-b13b-d90e3962e935" /> <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/232733ec-b4f5-4cac-b307-6d114495fc33" /> <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/c7b45d5e-b23b-4efb-b9b6-d9c2e8afd822" /> <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/ea009975-144b-48be-979e-4e455f9059f7" /> <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/ed88b3c5-6053-4f4c-a79a-0328bf33911d" /> <img width="99" height="55" alt="image" src="https://github.com/user-attachments/assets/f6e50d0a-a807-4603-98f5-b3b8d3829fc3" /> <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/ad1fcf28-44b7-4d21-b48c-771c9859de1e" />
+
+
+
+
+
 
    <details>
 <summary>$\color{#000000}{\text{hey.. open this}}$</summary>
 
-$\color{#9B9B9B}{\text{if you're looking at my profile.. you might aswell sign my ata and check my socials right?? ahaha... no? ok.}}$ 
+$\color{#9B9B9B}{\text{if you're looking at my profile..  you might aswell check}}$ 
+$\color{#9B9B9B}{\text{my socials right..?? aha... no..?? ok.}}$ 
  
 $\color{#6D6D6D}{\text{oc repository if you're interested ok...}}$ https://github.com/melootonin/caleb-oliver
 
 $\color{#484848}{\text{im mostly a mcu watcher... so please educate me and recommend me comics!!}}$ 
+$\color{#484848}{\text{comics!}}$ 
+
 
 
 </details>
@@ -76,17 +87,20 @@ $\color{#484848}{\text{im mostly a mcu watcher... so please educate me and recom
 </tr>
 </table>
 
-<!-- image collageuhhhhhh -->
+
 <p align="center">
-  <img src="YOUR_IMAGE_1" width="32%">
-  <img src="YOUR_IMAGE_2" width="32%">
-  <img src="YOUR_IMAGE_3" width="32%">
+<img width="250" height="90" alt="image" src="https://github.com/user-attachments/assets/ca5f7c63-a665-402f-8113-017097d522d3" />
+
+<img width="245" height="90" alt="image" src="https://github.com/user-attachments/assets/6a457414-e403-4b46-8774-ffdf33800972" />
+<img width="250" height="90" alt="image" src="https://github.com/user-attachments/assets/08495b29-d510-460f-8dd3-8fd5506bf290" />
+
+<img width="245" height="90" alt="image" src="https://github.com/user-attachments/assets/506b0896-342d-45a0-b831-5422db6ef6fc" />
+
+
 </p>
 
-<!-- intervesitsthiwt -->
 
 
-<!-- extra -->
 <table width="100%">
 <tr>
 <td colspan="2" align="center">
@@ -135,18 +149,14 @@ $\color{#484848}{\text{art by hiro @shrimpfriedhiro on X}}$<br>
 
 
 
-<!-- artwork -->
+
+
 <p align="center">
-  <img src="YOUR_TALL_ARTWORK" width="100%">
-</p>
+<img width="250" height="90" alt="image" src="https://github.com/user-attachments/assets/7e71414a-7b0e-4e8b-b92b-c2053c3f2d65" />
 
+<img width="245" height="90" alt="image" src="https://github.com/user-attachments/assets/1873595c-4692-4561-8725-f70ef0769419" />
+<img width="250" height="90" alt="image" src="https://github.com/user-attachments/assets/d6e614ef-1d45-4307-8651-7fde61f0fa7f" />
 
-
-<!-- last images -->
-<p align="center">
-  <img src="YOUR_IMAGE_5" width="49%">
-  <img src="YOUR_IMAGE_6" width="49%">
-</p>
-
+<img width="245" height="90" alt="image" src="https://github.com/user-attachments/assets/d653e242-1bbb-4da2-a7a3-75ccd509cdce" />
 
 <img width="1557" height="429" alt="image" src="https://github.com/user-attachments/assets/3e59279e-a049-4a78-af16-85a59c852a82" />
