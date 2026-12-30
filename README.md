@@ -14,7 +14,8 @@
 </tr>
 <tr>
 <td width="48%">
-asdsadsdf dfgsdfg</td>
+<img width="839" height="1040" alt="image" src="https://github.com/user-attachments/assets/1a035881-da8b-4b6c-97a5-2c237548296f" />
+
 <td width="52%" align="center">
 
   <h2>
