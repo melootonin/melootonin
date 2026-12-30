@@ -107,7 +107,8 @@ $\color{#484848}{\text{supernatural}}$<br>
 <td width="52%" align="center">
 
 
-<img src="YOUR_IMAGE_2" width="32%">
+<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/edccdce4-024d-4eb9-8fb0-f11d1c1cca71" />
+
 
 
 </td>
