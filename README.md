@@ -160,5 +160,10 @@ $\color{#484848}{\text{art by hiro @shrimpfriedhiro on X}}$<br>
   <img width="1557" height="429" alt="image" src="https://github.com/user-attachments/assets/3e59279e-a049-4a78-af16-85a59c852a82" />
 
 $\color{#484848}{\text{best viewed on pc}}$<br>
+
+<img width="335" height="76" alt="image" src="https://github.com/user-attachments/assets/c44a9ffe-4df2-4a83-9951-67ee958c0171" />
+
 <!-- git by @melootoninn -->
+
+
 
